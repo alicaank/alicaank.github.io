@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Alican Karaomer - robotics, SLAM, and computer vision portfolio.">
+  <title>Alican Karaomer | AK</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=11">
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <canvas id="pointcloud-bg" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a class="brand" href="#home">AK</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#home">Home</a>
+      <a href="#about">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="section hero reveal">
+      <div class="hero-copy">
+        <p class="eyebrow">ROBOTICS / SLAM / COMPUTER VISION</p>
+        <h1>Alican Karaomer</h1>
+        <p class="lead">
+          I build computer vision systems that turn raw sensor data into
+          robust 3D scene understanding: visual-LiDAR-GNSS fusion, real-time
+          SLAM/localization, and deployment-grade depth estimation.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Explore Projects</a>
+          <a class="btn btn-secondary" href="https://arxiv.org/abs/2510.06216" target="_blank" rel="noreferrer">Publication: arXiv:2510.06216</a>
+        </div>
+        <ul class="hero-meta">
+          <li>Munich, Germany</li>
+          <li>M.Sc. Informatics (TUM)</li>
+          <li>Thesis: Video World Models + 3DGS</li>
+        </ul>
+        <div class="bg-controls">
+          <p>Background Point Cloud</p>
+          <div class="shape-controls" role="group" aria-label="Point cloud shape">
+            <button class="shape-btn is-active" type="button" data-shape="knot">Knot</button>
+            <button class="shape-btn" type="button" data-shape="gyroid">Gyroid</button>
+            <button class="shape-btn" type="button" data-shape="helix">Helix</button>
+            <button class="shape-btn" type="button" data-shape="sphere">Sphere</button>
+          </div>
+          <div class="lab-foot">
+            <span id="shape-label">Shape: Knot</span>
+            <span id="point-count">Points: 2800</span>
+            <span>Drag anywhere to orbit · Alt + Scroll to zoom</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section reveal">
+      <p class="eyebrow">FLIGHT LOG</p>
+      <h2 class="section-title">Experience &amp; Education</h2>
+
+      <div class="split-grid">
+        <div>
+          <p class="column-title">WORK EXPERIENCE</p>
+          <ol class="timeline">
+            <li>
+              <p class="time">OCT 2024 - PRESENT</p>
+              <h3>Siemens - Working Student, Localization R&amp;D</h3>
+              <p class="loc">Driverless Railway · Munich, Germany</p>
+              <p>Built LiDAR/GNSS/camera fusion pipelines, registration + optimization workflows, and automation tooling for large-run reproducibility.</p>
+            </li>
+            <li>
+              <p class="time">JUL 2022 - AUG 2024</p>
+              <h3>Luxoft - Software Developer (BMW AD Platform)</h3>
+              <p class="loc">Full-time &amp; Working Student · Munich, Germany</p>
+              <p>Refactored modules, built JSON-to-C++ code generation, and shipped dashboard + CI improvements for defect analytics.</p>
+            </li>
+            <li>
+              <p class="time">FEB 2021 - JUN 2022</p>
+              <h3>Polonom Robotics - Robotics Software Engineer</h3>
+              <p class="loc">Istanbul, Turkey</p>
+              <p>Contributed to robotics software workflows with focus on mapping, perception engineering, and multi-UGV fleet exploration.</p>
+            </li>
+          </ol>
+        </div>
+
+        <div>
+          <p class="column-title">EDUCATION</p>
+          <ol class="timeline short">
+            <li>
+              <p class="time">APR 2023 - MAR 2026</p>
+              <h3>Technische Universitat Munchen (TUM)</h3>
+              <p class="loc">M.Sc. Informatics</p>
+              <p>Thesis: Video World Models + feed-forward 3DGS. Courses: Deep Learning, 3D Geometry, Autonomous Driving, Computer Vision.</p>
+            </li>
+            <li>
+              <p class="time">SEP 2017 - JUN 2022</p>
+              <h3>Yildiz Technical University</h3>
+              <p class="loc">B.Sc. Computer Engineering (GPA: 3.46/4.0)</p>
+              <p>Istanbul, Turkey. Thesis: 2.5D belt-based exploration for mobile robots.</p>
+            </li>
+            <li>
+              <p class="time">PUBLICATION</p>
+              <h3>DropD-SLAM</h3>
+              <p class="loc">Dynamic-scene dense visual SLAM</p>
+              <p><a href="https://arxiv.org/abs/2510.06216" target="_blank" rel="noreferrer">arXiv:2510.06216</a></p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <p class="eyebrow">SYSTEM CAPABILITIES</p>
+      <h2 class="section-title">Core Skills</h2>
+
+      <div class="skill-grid">
+        <article class="skill-card">
+          <h3>SLAM &amp; MAPPING</h3>
+          <p>Building real-time localization and mapping systems from LiDAR, cameras, and IMU data.</p>
+          <ul>
+            <li>GTSAM</li><li>Factor Graphs</li><li>Registration/ICP</li><li>Sensor Fusion</li><li>ORB-SLAM3</li><li>MASt3R-SLAM</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>ROBOTICS</h3>
+          <p>End-to-end robotics software from perception to planning and control.</p>
+          <ul>
+            <li>ROS/ROS2</li><li>Perception</li><li>Path Planning (A*)</li><li>Frontier Exploration</li><li>Multi-Robot Systems</li><li>Gazebo</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>3D CV / ML</h3>
+          <p>Learned 3D representations, neural rendering, and GPU-accelerated inference.</p>
+          <ul>
+            <li>3D Gaussian Splatting</li><li>Differentiable Rendering</li><li>Depth Pipelines</li><li>PyTorch</li><li>TensorRT</li><li>CUDA</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>LANGUAGES &amp; TOOLS</h3>
+          <p>Production-grade systems programming with modern build and deployment tooling.</p>
+          <ul>
+            <li>C/C++</li><li>Python</li><li>Rust</li><li>Docker</li><li>CMake</li><li>Bazel</li><li>OpenCV</li><li>PCL</li><li>Eigen</li><li>Ceres</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <p class="eyebrow">MISSION ARCHIVE</p>
+      <h2 class="section-title">Projects &amp; Publications</h2>
+      <p class="section-note">Selected engineering and research milestones from CV + GitHub work.</p>
+
+      <div class="project-controls">
+        <div class="filters" role="group" aria-label="Project filters">
+          <button class="filter is-active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="research">Research</button>
+          <button class="filter" type="button" data-filter="robotics">Robotics</button>
+          <button class="filter" type="button" data-filter="industry">Industry</button>
+          <button class="filter" type="button" data-filter="award">Award</button>
+        </div>
+        <p class="project-count"><span id="project-count">6</span> interactive cards</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card" data-kind="research">
+          <p class="tag">PUBLICATION</p>
+          <h3>DropD-SLAM</h3>
+          <p>Real-time monocular SLAM approaching RGB-D accuracy using pretrained depth and learned keypoint descriptors.</p>
+          <a href="https://arxiv.org/abs/2510.06216" target="_blank" rel="noreferrer">arXiv:2510.06216</a>
+          <button class="card-toggle" type="button" aria-expanded="false">Expand</button>
+          <div class="card-expand">
+            <p>Highlights: dynamic-scene handling, learned depth priors, and robust real-time monocular tracking.</p>
+          </div>
+        </article>
+        <article class="project-card" data-kind="industry">
+          <p class="tag">SIEMENS</p>
+          <h3>Railway Corridor Mapping Pipeline</h3>
+          <p>Dockerized km-scale mapping fusing LiDAR + GNSS + cameras for driverless train localization with factor-graph optimization.</p>
+          <button class="card-toggle" type="button" aria-expanded="false">Expand</button>
+          <div class="card-expand">
+            <p>Highlights: calibration-aware ingestion, long-run automation, and robust optimization constraints.</p>
+          </div>
+        </article>
+        <article class="project-card" data-kind="award">
+          <p class="tag">AWARD</p>
+          <h3>TEKNOFEST 2021 - 1st Place</h3>
+          <p>Autonomous-parking motion planning using Bezier curves; SLAM with IMU and VLP-16 LiDAR in the Robotaxi competition.</p>
+          <button class="card-toggle" type="button" aria-expanded="false">Expand</button>
+          <div class="card-expand">
+            <p>Highlights: integrated planning + SLAM under competitive field constraints.</p>
+          </div>
+        </article>
+        <article class="project-card" data-kind="robotics">
+          <p class="tag">ROBOTICS</p>
+          <h3>Multi-UGV Frontier Exploration</h3>
+          <p>2D/2.5D frontier exploration in C++/ROS1 enabling autonomous indoor mapping with multi-robot fleets.</p>
+          <button class="card-toggle" type="button" aria-expanded="false">Expand</button>
+          <div class="card-expand">
+            <p>Highlights: distributed frontier ranking and practical multi-robot map growth.</p>
+          </div>
+        </article>
+        <article class="project-card" data-kind="robotics">
+          <p class="tag">ROBOTICS</p>
+          <h3>UAV 3D Path Planning</h3>
+          <p>3D A* path-planning module with volumetric cost maps for UAV tunnel/cave inspection.</p>
+          <button class="card-toggle" type="button" aria-expanded="false">Expand</button>
+          <div class="card-expand">
+            <p>Highlights: volumetric safety costs and real-flight validation workflows.</p>
+          </div>
+        </article>
+        <article class="project-card" data-kind="research">
+          <p class="tag">THESIS</p>
+          <h3>Video World Models + 3DGS</h3>
+          <p>Ongoing M.Sc. thesis on feed-forward 3D Gaussian Splatting for fast scene representation and novel-view synthesis.</p>
+          <button class="card-toggle" type="button" aria-expanded="false">Expand</button>
+          <div class="card-expand">
+            <p>Highlights: fast scene synthesis using feed-forward representations with strong view consistency targets.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="repo-strip">
+        <a href="https://github.com/alicaank/kinect_fusion" target="_blank" rel="noreferrer">kinect_fusion</a>
+        <a href="https://github.com/alicaank/Unidepth-Tensorrt" target="_blank" rel="noreferrer">Unidepth-TensorRT</a>
+        <a href="https://github.com/alicaank/DepthAnythingV2-TensorRT" target="_blank" rel="noreferrer">DepthAnythingV2-TensorRT</a>
+        <a href="https://github.com/alicaank?tab=repositories" target="_blank" rel="noreferrer">All Repositories</a>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <p class="eyebrow">ESTABLISH LINK</p>
+      <h2 class="section-title">Contact</h2>
+      <p class="contact-intro">Open for research collaborations, robotics engineering roles, and perception systems projects. Currently based in Munich, Germany.</p>
+
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:alicaank14@gmail.com"><span>Email</span><strong>alicaank14@gmail.com</strong></a>
+        <a class="contact-card" href="https://www.linkedin.com/in/alican-karaomer/" target="_blank" rel="noreferrer"><span>LinkedIn</span><strong>alican-karaomer</strong></a>
+        <a class="contact-card" href="https://github.com/alicaank" target="_blank" rel="noreferrer"><span>GitHub</span><strong>alicaank</strong></a>
+        <a class="contact-card" href="https://arxiv.org/abs/2510.06216" target="_blank" rel="noreferrer"><span>arXiv</span><strong>2510.06216</strong></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Alican Karaomer · AK</p>
+  </footer>
+
+  <script src="script.js?v=11"></script>
+</body>
+</html>

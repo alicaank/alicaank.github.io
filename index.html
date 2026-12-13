@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Alican Karaomer, robotics and computer vision engineer in Munich. Projects in SLAM, sensor fusion and 3D mapping.">
+  <meta name="description" content="Alican Karaomer, robotics and computer vision engineer in Munich specializing in SLAM, sensor fusion and 3D mapping.">
   <title>Alican Karaomer · Robotics &amp; Computer Vision</title>
-  <link rel="stylesheet" href="styles.css?v=12">
+  <link rel="stylesheet" href="styles.css?v=13">
   <script defer src="script.js?v=12"></script>
 </head>
 <body id="home">
@@ -18,7 +18,6 @@
   <header>
     <a class="logo" href="#home" aria-label="Alican Karaomer home">AK<span>.</span></a>
     <nav aria-label="Main">
-      <a href="#projects">Projects</a>
       <a href="#about">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact <svg><use href="#arrow"/></svg></a>
@@ -41,76 +40,19 @@
         <canvas aria-label="Blue trefoil point cloud. Drag or use arrow keys to rotate." tabindex="0" title="Drag to rotate"></canvas>
       </div>
     </section>
-    <section id="projects">
-      <div class="heading">
-        <h2>Selected projects</h2>
-        <a href="https://github.com/alicaank?tab=repositories">All repositories <svg><use href="#arrow"/></svg></a>
-      </div>
-      <details>
-        <summary>
-          <svg class="diagram" viewBox="0 0 100 66" aria-hidden="true"><path d="m14 41 27-27 23 7-7 28-24-6 8-29m-27 27 50-20M14 41l43 8m-43-8 19 2"/><path stroke-dasharray="2 3" d="M52 34 81 16M52 34l34 3M52 34l23 18"/><circle cx="81" cy="16" r="2"/><circle cx="86" cy="37" r="2"/><circle cx="75" cy="52" r="2"/></svg>
-          <span><strong>DropD-SLAM</strong>Real-time 3D mapping from a single camera in dynamic scenes.</span>
-          <small>Publication</small>
-        </summary>
-        <p>I combined learned depth estimates and keypoint descriptors to track camera motion and reconstruct dense maps, approaching the accuracy of RGB-D systems. <a href="https://arxiv.org/abs/2510.06216">Read the paper on arXiv ↗</a></p>
-      </details>
-      <details>
-        <summary>
-          <svg class="diagram" viewBox="0 0 100 66" aria-hidden="true"><path d="M12 59Q41 22 78 10M46 59Q51 28 83 10M14 49h42M23 41h37M32 34h32M40 28h29M48 23h25M55 19h21M62 15h17M67 11h14M18 30V10h14v6M81 51V25H70v5"/></svg>
-          <span><strong>Railway corridor mapping</strong>Sensor fusion for driverless train localization at Siemens.</span>
-          <small>Industry</small>
-        </summary>
-        <p>I built a pipeline that aligns LiDAR scans, GNSS positions and camera data across kilometers of track. I used factor graphs to refine the map and Docker to make long runs reproducible.</p>
-      </details>
-      <details>
-        <summary>
-          <svg class="diagram" viewBox="0 0 100 66" aria-hidden="true"><g transform="rotate(-28 50 33)"><rect x="26" y="21" width="48" height="24" rx="7"/><path d="M36 23q6 10 0 20l24-1q-4-9 0-18ZM31 17H16v32h15M68 17h15v32H68"/></g></svg>
-          <span><strong>Autonomous parking</strong>First place in the 2021 TEKNOFEST Robotaxi competition.</span>
-          <small>Award</small>
-        </summary>
-        <p>I used Bézier curves to plan parking maneuvers and combined VLP-16 LiDAR with inertial measurements for localization and mapping.</p>
-      </details>
-      <details>
-        <summary>
-          <svg class="diagram" viewBox="0 0 100 66" aria-hidden="true"><path stroke-dasharray="3 3" d="m20 23 39 24 21-29Z"/><circle cx="20" cy="23" r="7"/><circle cx="59" cy="47" r="7"/><circle cx="80" cy="18" r="7"/></svg>
-          <span><strong>Multi-robot exploration</strong>Coordinated indoor mapping for a fleet of ground robots.</span>
-          <small>Robotics</small>
-        </summary>
-        <p>I wrote C++ and ROS software that ranks unexplored boundaries on 2D and 2.5D maps so robots can divide up the search.</p>
-      </details>
-      <details>
-        <summary>
-          <svg class="diagram" viewBox="0 0 100 66" aria-hidden="true"><path d="m50 6 32 15v25L50 60 18 46V21ZM18 21l32 15 32-15M50 36v24"/><path stroke-width="2.5" d="m18 46 24-12 8-14 32 1"/></svg>
-          <span><strong>3D path planning</strong>Drone navigation for tunnel and cave inspections.</span>
-          <small>Robotics</small>
-        </summary>
-        <p>I implemented 3D A* search over volumetric cost maps to plan routes that keep drones clear of obstacles.</p>
-      </details>
-      <details>
-        <summary>
-          <svg class="diagram" viewBox="0 0 100 66" aria-hidden="true"><g transform="rotate(-30 50 33)"><ellipse cx="50" cy="33" rx="37" ry="12"/><ellipse cx="50" cy="33" rx="30" ry="19"/><ellipse cx="50" cy="33" rx="17" ry="25"/><ellipse cx="50" cy="33" rx="7" ry="26"/></g></svg>
-          <span><strong>Video world models</strong>Novel view synthesis with 3D Gaussian splatting.</span>
-          <small>Thesis</small>
-        </summary>
-        <p>My master’s thesis at TUM explores how feed-forward models can turn video into a 3D representation and render consistent views from new angles.</p>
-      </details>
-      <div class="links code">
-        <a href="https://github.com/alicaank/kinect_fusion">Kinect Fusion ↗</a>
-        <a href="https://github.com/alicaank/Unidepth-Tensorrt">UniDepth TensorRT ↗</a>
-        <a href="https://github.com/alicaank/DepthAnythingV2-TensorRT">Depth Anything V2 TensorRT ↗</a>
-      </div>
-    </section>
     <section id="about">
       <h2>Experience</h2>
       <dl>
-        <dt>Oct 2024 – Present</dt><dd><strong>Siemens · Working Student, Localization R&amp;D</strong>Sensor fusion, scan registration and mapping for driverless trains in Munich.</dd>
-        <dt>Jul 2022 – Aug 2024</dt><dd><strong>Luxoft · Software Developer</strong>C++ code generation and defect analysis tools for BMW’s autonomous driving platform in Munich.</dd>
-        <dt>Feb 2021 – Jun 2022</dt><dd><strong>Polonom Robotics · Robotics Software Engineer</strong>Perception and multi-robot exploration for ground vehicles in Istanbul.</dd>
+        <dt>Oct 2024 – Present</dt><dd><strong>Siemens · Working Student, Localization R&amp;D</strong>I combine LiDAR, GNSS and camera data to map railway corridors for driverless trains.</dd>
+        <dt>Jul 2022 – Aug 2024</dt><dd><strong>Luxoft · Software Developer</strong>I built C++ code generators and defect analysis tools for BMW’s autonomous driving platform.</dd>
+        <dt>Feb 2021 – Jun 2022</dt><dd><strong>Polonom Robotics · Robotics Software Engineer</strong>I developed C++ and ROS software that lets ground robots map indoor spaces together.</dd>
       </dl>
-      <h2>Education</h2>
+      <h2 id="education">Education</h2>
       <dl>
         <dt>Apr 2023 – Mar 2026</dt><dd><strong>Technical University of Munich</strong>M.Sc. Informatics · Video world models and 3D Gaussian splatting</dd>
         <dt>Sep 2017 – Jun 2022</dt><dd><strong>Yıldız Technical University</strong>B.Sc. Computer Engineering · GPA 3.46/4.0 · 2.5D exploration for mobile robots</dd>
+        <dt>Publication</dt><dd><a href="https://arxiv.org/abs/2510.06216">DropD-SLAM ↗</a> · Real-time 3D mapping with a single camera</dd>
+        <dt>Award</dt><dd>First place · TEKNOFEST Robotaxi, 2021 · Autonomous parking</dd>
       </dl>
     </section>
     <section id="skills">

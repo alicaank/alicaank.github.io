@@ -22,5 +22,5 @@ Then open `http://localhost:8080`.
 ## Customize Quickly
 
 - Update profile/about text in `index.html`
-- Add or edit project disclosures in `index.html` under `#projects`
+- Edit work experience and education in the #about section of index.html
 - Adjust colors and fonts in `styles.css` (`:root` variables)

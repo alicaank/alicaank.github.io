@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Alican Karaomer, robotics and computer vision engineer in Munich specializing in SLAM, sensor fusion and 3D mapping.">
-  <title>Alican Karaomer · Robotics &amp; Computer Vision</title>
-  <link rel="stylesheet" href="styles.css?v=13">
+  <meta name="description" content="Alican Karaömer, research engineer in Munich working on generative AI, 3D vision and robotics.">
+  <title>Alican Karaömer · Generative AI, 3D Vision and Robotics</title>
+  <link rel="stylesheet" href="styles.css?v=14">
   <script defer src="script.js?v=12"></script>
 </head>
 <body id="home">
@@ -16,9 +16,10 @@
     <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M4 1h16q3 0 3 3v16q0 3-3 3H4q-3 0-3-3V4q0-3 3-3Zm.6 8h3v10h-3Zm1.5-5a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 1 0 0-3.6ZM10 9v10h3v-5.3c0-2.8 3.6-3.2 3.6 0V19h3.1v-6.2c0-4.9-5.1-4.9-6.7-2.4V9Z"/></symbol>
   </svg>
   <header>
-    <a class="logo" href="#home" aria-label="Alican Karaomer home">AK<span>.</span></a>
+    <a class="logo" href="#home" aria-label="Alican Karaömer home">AK<span>.</span></a>
     <nav aria-label="Main">
       <a href="#about">Experience</a>
+      <a href="#publications">Publications</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact <svg><use href="#arrow"/></svg></a>
     </nav>
@@ -27,9 +28,9 @@
     <section class="intro">
       <div>
         <p class="location"><svg viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>Munich, Germany</p>
-        <h1>Alican Karaomer<span>.</span></h1>
-        <p class="role">Robotics &amp; Computer Vision Engineer</p>
-        <p class="bio">I build systems that help robots understand where they are and map the world around them using cameras, LiDAR and satellite data.</p>
+        <h1>Alican Karaömer<span>.</span></h1>
+        <p class="role">Generative AI, 3D Vision and Robotics</p>
+        <p class="bio">I’m a research engineer studying how video models can keep a 3D scene consistent as the camera moves. At Siemens Mobility, I build mapping and localization systems for driverless trains.</p>
         <div class="links">
           <a href="mailto:alicaank14@gmail.com"><svg><use href="#mail"/></svg>Email</a>
           <a href="https://github.com/alicaank"><svg><use href="#github"/></svg>GitHub</a>
@@ -43,30 +44,46 @@
     <section id="about">
       <h2>Experience</h2>
       <dl>
-        <dt>Oct 2024 – Present</dt><dd><strong>Siemens · Working Student, Localization R&amp;D</strong>I combine LiDAR, GNSS and camera data to map railway corridors for driverless trains.</dd>
-        <dt>Jul 2022 – Aug 2024</dt><dd><strong>Luxoft · Software Developer</strong>I built C++ code generators and defect analysis tools for BMW’s autonomous driving platform.</dd>
-        <dt>Feb 2021 – Jun 2022</dt><dd><strong>Polonom Robotics · Robotics Software Engineer</strong>I developed C++ and ROS software that lets ground robots map indoor spaces together.</dd>
+        <dt>Oct 2024 – Present</dt><dd><strong>Siemens Mobility · Working Student, Localization R&amp;D</strong>I combine LiDAR, camera, IMU and GNSS data to build 3D railway maps in C++ and Python.</dd>
+        <dt>Jul 2022 – Aug 2024</dt><dd><strong>Luxoft Germany · C++ Software Developer</strong>I built tools to evaluate automotive software and analyze more than 50,000 defect records.</dd>
+        <dt>Feb 2021 – Jun 2022</dt><dd><strong>Polonom Robotics · Robotics Software Engineer</strong>I developed and tested LiDAR-inertial SLAM for drones and ground robots in simulation and on hardware.</dd>
       </dl>
       <h2 id="education">Education</h2>
       <dl>
-        <dt>Apr 2023 – Mar 2026</dt><dd><strong>Technical University of Munich</strong>M.Sc. Informatics · Video world models and 3D Gaussian splatting</dd>
-        <dt>Sep 2017 – Jun 2022</dt><dd><strong>Yıldız Technical University</strong>B.Sc. Computer Engineering · GPA 3.46/4.0 · 2.5D exploration for mobile robots</dd>
-        <dt>Publication</dt><dd><a href="https://arxiv.org/abs/2510.06216">DropD-SLAM ↗</a> · Real-time 3D mapping with a single camera</dd>
+        <dt>Apr 2023 – Sep 2026</dt><dd><strong>Technical University of Munich</strong>M.Sc. Informatics · Thesis grade 1.0<br>GaussVerse explores how 3D Gaussian representations can guide video generation from camera poses.</dd>
+        <dt>Sep 2017 – Jun 2022</dt><dd><strong>Yıldız Technical University</strong>B.Sc. Computer Engineering · GPA 3.46/4.0<br>2.5D exploration for mobile robots</dd>
         <dt>Award</dt><dd>First place · TEKNOFEST Robotaxi, 2021 · Autonomous parking</dd>
+      </dl>
+    </section>
+    <section id="publications">
+      <h2>Publications</h2>
+      <dl>
+        <dt>2026 · First author</dt>
+        <dd>
+          <strong>Re-Aim: Correcting Trajectory Drift in Frozen Video World Models</strong>
+          <a href="https://arxiv.org/abs/2612.07976">arXiv ↗</a> · <a href="https://alicaank.github.io/Re-Aim/">Project page ↗</a>
+        </dd>
+        <dt>2025 · Co-first author</dt>
+        <dd>
+          <strong>Dropping the D: RGB-D SLAM Without the Depth Sensor</strong>
+          <a href="https://arxiv.org/abs/2510.06216">arXiv ↗</a>
+        </dd>
       </dl>
     </section>
     <section id="skills">
       <h2>Skills</h2>
       <dl>
+        <dt>Generative AI</dt><dd>PyTorch, diffusion transformers, autoregressive video generation, model adaptation</dd>
+        <dt>3D vision</dt><dd>Multi-view geometry, 3D Gaussian splatting, depth estimation, differentiable rendering, OpenCV</dd>
+        <dt>Robotics</dt><dd>ROS, ROS 2, Gazebo, perception, A* path planning, multi-robot exploration</dd>
         <dt>SLAM &amp; mapping</dt><dd>Sensor fusion, factor graphs, ICP, GTSAM, ORB-SLAM3, MASt3R-SLAM</dd>
-        <dt>Robotics</dt><dd>ROS, ROS 2, Gazebo, A* path planning, multi-robot exploration</dd>
-        <dt>3D vision &amp; ML</dt><dd>Depth estimation, Gaussian splatting, differentiable rendering, PyTorch, TensorRT, CUDA</dd>
-        <dt>Languages &amp; tools</dt><dd>C/C++, Python, Rust, Docker, CMake, Bazel, OpenCV, PCL, Eigen, Ceres</dd>
+        <dt>ML systems</dt><dd>CUDA, ONNX, TensorRT, Azure ML, Slurm, Docker</dd>
+        <dt>Languages &amp; tools</dt><dd>C/C++, Python, Rust, CMake, Bazel, PCL, Eigen, Ceres</dd>
       </dl>
     </section>
     <section id="contact">
       <h2>Contact</h2>
-      <p>Get in touch about research collaborations or robotics engineering roles.</p>
+      <p>Get in touch about research collaborations or engineering roles in generative AI, 3D vision and robotics.</p>
       <div class="links">
         <a href="mailto:alicaank14@gmail.com">alicaank14@gmail.com ↗</a>
         <a href="https://www.linkedin.com/in/alican-karaomer/">LinkedIn ↗</a>
@@ -74,6 +91,6 @@
       </div>
     </section>
   </main>
-  <footer>© Alican Karaomer <a href="#home">Back to top ↑</a></footer>
+  <footer>© Alican Karaömer <a href="#home">Back to top ↑</a></footer>
 </body>
 </html>

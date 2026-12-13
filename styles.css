@@ -68,3 +68,11 @@ footer {padding: 32px 0}
   nav {font-size: 12px; gap: 9px}
   .links {gap: 12px}
 }
+
+@media(max-width: 420px) {
+  nav {font-size: 12px; gap: 2.3vw}
+}
+@media(max-width: 350px) {
+  header {height: auto; flex-direction: column; gap: 10px; padding: 14px 0}
+  nav {width: 100%; justify-content: space-between}
+}
